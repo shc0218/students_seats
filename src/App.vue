@@ -124,7 +124,7 @@
 
           <div v-if="modalTab === 'list'" class="bulk-input-form">
             <p class="form-hint">이름을 줄바꿈이나 쉼표로 구분하여 입력하세요.</p>
-            <textarea v-model="bulkInput" placeholder="강건우&#10;김철수&#10;이영희..." class="bulk-textarea"></textarea>
+            <textarea v-model="bulkInput" placeholder="김철수&#10;이영희..." class="bulk-textarea"></textarea>
             <button @click="importFromBulk" class="btn-bulk-import">명단 업데이트</button>
           </div>
         </div>
